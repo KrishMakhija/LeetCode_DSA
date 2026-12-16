@@ -5,7 +5,7 @@
     "name": "Divide and Conquer",
     "tagId": "12"
   },
-  "updatedAt": "2026-12-16T17:52:28.344Z",
+  "updatedAt": "2026-12-16T18:15:45.475Z",
   "problems": [
     {
       "frontendId": "53",
@@ -23,7 +23,7 @@
           "filename": "0053-maximum-subarray.java",
           "path": "0053-maximum-subarray/0053-maximum-subarray.java",
           "sha": "222ef5d330bfaa566589aa1bf3aa81d1511728d6",
-          "lastSyncedAt": "2026-12-16T17:52:28.344Z"
+          "lastSyncedAt": "2026-12-16T18:15:45.475Z"
         }
       ]
     }
